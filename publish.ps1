@@ -45,6 +45,10 @@ function Test-GitRef([string] $Name) {
     return $LASTEXITCODE -eq 0
 }
 
+# git выводит пути в UTF-8: без этого PowerShell испортит русские имена файлов
+$consoleEncoding = [Console]::OutputEncoding
+[Console]::OutputEncoding = New-Object Text.UTF8Encoding $false
+
 $temp = Join-Path ([IO.Path]::GetTempPath()) ("void-publish-" + [guid]::NewGuid().ToString('N'))
 $staging = Join-Path $temp 'files'
 $tree = Join-Path $temp 'tree'
@@ -107,6 +111,7 @@ try {
     }
 }
 finally {
+    [Console]::OutputEncoding = $consoleEncoding
     if (Test-Path -LiteralPath $tree) {
         & git -C $PSScriptRoot worktree remove --force $tree
     }
