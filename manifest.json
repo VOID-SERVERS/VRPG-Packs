@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "build": "void-vrpg",
+  "revision": "0f3eb508130617ae",
+  "managed": [
+    "mods"
+  ],
+  "files": [
+    {
+      "path": "mods/sc-neoforge-26.4.1-alpha-0.0.3.jar",
+      "sha256": "3bd0bcbe2f15dfcbf41c3d70fd8987016b543d3c3b7d78caeea27fdf06e33760",
+      "size": 1809471
+    },
+    {
+      "path": "mods/voicechat-neoforge-2.6.28+26.4.1.jar",
+      "sha256": "d86f5040d3c438877178772d04c7763ec36b24b53fcabc9c2f282a5e6247734c",
+      "size": 4938789
+    },
+    {
+      "path": "mods/vrpg_client-0.1.0.jar",
+      "sha256": "71bb785adc022f52f6195cb958c3dd1487e3bcd78d98b0d0abaa9f313614d4ca",
+      "size": 21989
+    }
+  ]
+}
