@@ -1,0 +1,44 @@
+[
+  {
+    "path": "mods/BadOptimizations-3.0.2-26.1-4.jar",
+    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/Yvs8Kmgr/BadOptimizations-3.0.2-26.1-4.jar",
+    "sha256": "ffa2f5e68a189edd301a5f924b3f66d683a79bf590af06ba51ffb079f57ddf64",
+    "size": 75769,
+    "project": "g96Z4WVZ"
+  },
+  {
+    "path": "mods/ImmediatelyFast-NeoForge-1.18.1+26.4.1.jar",
+    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/DB76inz7/ImmediatelyFast-NeoForge-1.18.1%2B26.4.1.jar",
+    "sha256": "13f03f65bc62bccee7a031a5585358dba413912b15f1ea218a6af1b5a41dbdd4",
+    "size": 115676,
+    "project": "5ZwdcRci"
+  },
+  {
+    "path": "mods/dynamic-fps-3.11.12+minecraft-26.4.0-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/LuOkin3t/dynamic-fps-3.11.12%2Bminecraft-26.4.0-neoforge.jar",
+    "sha256": "bf81ab114951733e1971bb8d448e9f8340fdad09023d58d6a8ebe283695ba96d",
+    "size": 186945,
+    "project": "LQ3K71Q1"
+  },
+  {
+    "path": "mods/entityculling-neoforge-1.12.3-mc26.4.jar",
+    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/fmToN1Hw/entityculling-neoforge-1.12.3-mc26.4.jar",
+    "sha256": "8a1d3642d4e1cc03becf212c2a2ff40deaa229930a879c5053a724165fdbc3e3",
+    "size": 1515639,
+    "project": "NNAgCjsB"
+  },
+  {
+    "path": "mods/ferritecore-9.0.0-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/LtVvw4uS/ferritecore-9.0.0-neoforge.jar",
+    "sha256": "a3292dadb1caf7ad220d3a4b68abff2ad58592ddd372160f9cf66c57d159b539",
+    "size": 71947,
+    "project": "uXXizFIs"
+  },
+  {
+    "path": "mods/sodium-neoforge-0.9.4+mc26.4.jar",
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/dlZOrj9H/sodium-neoforge-0.9.4%2Bmc26.4.jar",
+    "sha256": "e2180f0e65035f4536b9037cb93fbdfc98f691ca1f5fb94c30096ee81b1a0846",
+    "size": 1211434,
+    "project": "AANobbMI"
+  }
+]
