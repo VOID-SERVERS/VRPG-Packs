@@ -1,7 +1,7 @@
 {
   "version": 1,
   "build": "void-vrpg",
-  "revision": "f950cf8a6208061c",
+  "revision": "a8f623dcc230b73a",
   "managed": [
     "mods"
   ],
@@ -71,6 +71,12 @@
       "sha256": "5b323f7163c89b92bf45ba0704bb955fe1ab97e0f25b90a507fb76d314ca60ec",
       "size": 945145,
       "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/6UzbDYBD/fusion-1.3.18.1-neoforge-mc26.4.jar"
+    },
+    {
+      "path": "mods/jamlib-neoforge-2.3.3-26.4.x.jar",
+      "sha256": "242d496cba0bf334a9f2de7fff47bf30f930da367800cadd44b17a252e6cceeb",
+      "size": 270324,
+      "url": "https://cdn.modrinth.com/data/IYY9Siz8/versions/WiwqoHnN/jamlib-neoforge-2.3.3-26.4.x.jar"
     },
     {
       "path": "mods/rechiseled-1.3.0-neoforge-mc26.4.jar",
