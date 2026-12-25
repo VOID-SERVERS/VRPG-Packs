@@ -1,7 +1,7 @@
 {
   "version": 1,
   "build": "void-vrpg",
-  "revision": "872cbe569f379d9c",
+  "revision": "f950cf8a6208061c",
   "managed": [
     "mods"
   ],
@@ -13,10 +13,40 @@
       "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/Yvs8Kmgr/BadOptimizations-3.0.2-26.1-4.jar"
     },
     {
+      "path": "mods/BiomesOPlenty-neoforge-26.4.1-26.3.0.0.33.jar",
+      "sha256": "5930ad84334584d59614814fba6aa8984156eb1cf5e6e4748d16cc71c75ad90a",
+      "size": 22966785,
+      "url": "https://cdn.modrinth.com/data/HXF82T3G/versions/HHzoHwtc/BiomesOPlenty-neoforge-26.4.1-26.3.0.0.33.jar"
+    },
+    {
+      "path": "mods/GlitchCore-neoforge-26.4.1-26.3.0.0.7.jar",
+      "sha256": "700f97e5c031acefbf271d3686d760f76748f40e96609f964f29f635d2065d03",
+      "size": 100430,
+      "url": "https://cdn.modrinth.com/data/s3dmwKy5/versions/ImBkxukA/GlitchCore-neoforge-26.4.1-26.3.0.0.7.jar"
+    },
+    {
       "path": "mods/ImmediatelyFast-NeoForge-1.18.1+26.4.1.jar",
       "sha256": "13f03f65bc62bccee7a031a5585358dba413912b15f1ea218a6af1b5a41dbdd4",
       "size": 115676,
       "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/DB76inz7/ImmediatelyFast-NeoForge-1.18.1%2B26.4.1.jar"
+    },
+    {
+      "path": "mods/MoreBannerFeatures-2.4.2+26.4.1-neoforge.jar",
+      "sha256": "481f561fa7272eb891f41d40458449d595756aa4776b7722656cbe41adcff9d7",
+      "size": 285849,
+      "url": "https://cdn.modrinth.com/data/FOaR4sIZ/versions/hqzQ3fK7/MoreBannerFeatures-2.4.2%2B26.4.1-neoforge.jar"
+    },
+    {
+      "path": "mods/TerraBlender-neoforge-26.4.1-26.3.0.0.11.jar",
+      "sha256": "36c0cb271f2dc09816220db2dd4b6df171f4d43e7f2f54959bffacca4ad6f5eb",
+      "size": 141028,
+      "url": "https://cdn.modrinth.com/data/kkmrDlKT/versions/VuGzhysb/TerraBlender-neoforge-26.4.1-26.3.0.0.11.jar"
+    },
+    {
+      "path": "mods/dungeons-and-taverns-6.2.0.jar",
+      "sha256": "8fad66c4f316cfa26599c6d58e4f4d5049932d19415336d47a767fc1a4c0ec07",
+      "size": 42569406,
+      "url": "https://cdn.modrinth.com/data/tpehi7ww/versions/xIZY0Uqm/dungeons-and-taverns-6.2.0.jar"
     },
     {
       "path": "mods/dynamic-fps-3.11.12+minecraft-26.4.0-neoforge.jar",
@@ -37,6 +67,18 @@
       "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/LtVvw4uS/ferritecore-9.0.0-neoforge.jar"
     },
     {
+      "path": "mods/fusion-1.3.18.1-neoforge-mc26.4.jar",
+      "sha256": "5b323f7163c89b92bf45ba0704bb955fe1ab97e0f25b90a507fb76d314ca60ec",
+      "size": 945145,
+      "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/6UzbDYBD/fusion-1.3.18.1-neoforge-mc26.4.jar"
+    },
+    {
+      "path": "mods/rechiseled-1.3.0-neoforge-mc26.4.jar",
+      "sha256": "81254811d19b5028ef0de52f3db16dd18e1ed23a38e5a27475b82d17ba8b16fb",
+      "size": 14039203,
+      "url": "https://cdn.modrinth.com/data/B0g2vT6l/versions/dQ0g485p/rechiseled-1.3.0-neoforge-mc26.4.jar"
+    },
+    {
       "path": "mods/sc-neoforge-26.4.1-alpha-0.0.3.jar",
       "sha256": "3bd0bcbe2f15dfcbf41c3d70fd8987016b543d3c3b7d78caeea27fdf06e33760",
       "size": 1809471
@@ -46,6 +88,24 @@
       "sha256": "e2180f0e65035f4536b9037cb93fbdfc98f691ca1f5fb94c30096ee81b1a0846",
       "size": 1211434,
       "url": "https://cdn.modrinth.com/data/AANobbMI/versions/dlZOrj9H/sodium-neoforge-0.9.4%2Bmc26.4.jar"
+    },
+    {
+      "path": "mods/supermartijn642configlib-1.1.8-neoforge-mc26.4.jar",
+      "sha256": "05763b2ab74910414382359c397c49b23c58b6917920033cbf55e525715250d5",
+      "size": 206422,
+      "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/EamsxnUU/supermartijn642configlib-1.1.8-neoforge-mc26.4.jar"
+    },
+    {
+      "path": "mods/supermartijn642corelib-1.1.29.1-neoforge-mc26.4.jar",
+      "sha256": "4dffbc0f6d209d88a005f1c58487ee0232b0f6584ab24e5bf7ecfcd864566f98",
+      "size": 632276,
+      "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/DjlWsOc2/supermartijn642corelib-1.1.29.1-neoforge-mc26.4.jar"
+    },
+    {
+      "path": "mods/variantsandventures-neoforge-1.0.31+mc26.4.jar",
+      "sha256": "69ab951df5653f190f4c18b8ba1f9f3dd8235ac7a4059e1167df14642200b263",
+      "size": 919772,
+      "url": "https://cdn.modrinth.com/data/lNDRiXkY/versions/BtB9AIRd/variantsandventures-neoforge-1.0.31%2Bmc26.4.jar"
     },
     {
       "path": "mods/voicechat-neoforge-2.6.28+26.4.1.jar",
