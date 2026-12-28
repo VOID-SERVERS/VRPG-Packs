@@ -1,7 +1,7 @@
 {
   "version": 1,
   "build": "void-vrpg",
-  "revision": "4a8899c8c95c3e91",
+  "revision": "a232c5d8062f3bb4",
   "managed": [
     "mods"
   ],
@@ -125,8 +125,8 @@
     },
     {
       "path": "mods/vrpg_content-0.1.0.jar",
-      "sha256": "9a5a720c8a849392635073facfb0e31834cb1749540497679c840c6bb30ef06f",
-      "size": 413261
+      "sha256": "ec44779ce4dd9dd0426b19682775686ed44482321e2ce69b7d403f5d52b602ee",
+      "size": 446250
     }
   ]
 }
