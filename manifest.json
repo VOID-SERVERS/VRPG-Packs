@@ -1,7 +1,7 @@
 {
   "version": 1,
   "build": "void-vrpg",
-  "revision": "6836e4f0f9b21105",
+  "revision": "cf6401114d76946b",
   "managed": [
     "mods"
   ],
@@ -47,12 +47,6 @@
       "sha256": "8fad66c4f316cfa26599c6d58e4f4d5049932d19415336d47a767fc1a4c0ec07",
       "size": 42569406,
       "url": "https://cdn.modrinth.com/data/tpehi7ww/versions/xIZY0Uqm/dungeons-and-taverns-6.2.0.jar"
-    },
-    {
-      "path": "mods/dynamic-fps-3.11.12+minecraft-26.4.0-neoforge.jar",
-      "sha256": "bf81ab114951733e1971bb8d448e9f8340fdad09023d58d6a8ebe283695ba96d",
-      "size": 186945,
-      "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/LuOkin3t/dynamic-fps-3.11.12%2Bminecraft-26.4.0-neoforge.jar"
     },
     {
       "path": "mods/entityculling-neoforge-1.12.3-mc26.4.jar",
