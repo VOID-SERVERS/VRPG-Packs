@@ -1,9 +1,9 @@
 [
   {
-    "path": "mods/BadOptimizations-3.0.2-26.1-4.jar",
-    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/Yvs8Kmgr/BadOptimizations-3.0.2-26.1-4.jar",
-    "sha256": "ffa2f5e68a189edd301a5f924b3f66d683a79bf590af06ba51ffb079f57ddf64",
-    "size": 75769,
+    "path": "mods/BadOptimizations-3.0.3-26.1-4.jar",
+    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/1Lk71gxV/BadOptimizations-3.0.3-26.1-4.jar",
+    "sha256": "0166b84c78bf1fd7391a31eedc52a2489542961c9356ac856c06dfff05f9c502",
+    "size": 76534,
     "project": "g96Z4WVZ"
   },
   {
@@ -28,10 +28,10 @@
     "project": "5ZwdcRci"
   },
   {
-    "path": "mods/MoreBannerFeatures-2.4.2+26.4.1-neoforge.jar",
-    "url": "https://cdn.modrinth.com/data/FOaR4sIZ/versions/hqzQ3fK7/MoreBannerFeatures-2.4.2%2B26.4.1-neoforge.jar",
-    "sha256": "481f561fa7272eb891f41d40458449d595756aa4776b7722656cbe41adcff9d7",
-    "size": 285849,
+    "path": "mods/MoreBannerFeatures-2.5+26.4.1-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/FOaR4sIZ/versions/3XRSReLh/MoreBannerFeatures-2.5%2B26.4.1-neoforge.jar",
+    "sha256": "a06a794b1f8d863ee98ad5d2306181ace498754158c1ca4a9066e1ad2a777c02",
+    "size": 313918,
     "project": "FOaR4sIZ"
   },
   {
@@ -70,10 +70,10 @@
     "project": "uXXizFIs"
   },
   {
-    "path": "mods/fusion-1.3.18.1-neoforge-mc26.4.jar",
-    "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/6UzbDYBD/fusion-1.3.18.1-neoforge-mc26.4.jar",
-    "sha256": "5b323f7163c89b92bf45ba0704bb955fe1ab97e0f25b90a507fb76d314ca60ec",
-    "size": 945145,
+    "path": "mods/fusion-1.3.20-neoforge-mc26.4.jar",
+    "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/q4v8pD8n/fusion-1.3.20-neoforge-mc26.4.jar",
+    "sha256": "372823861ac405c5804265941306846efbd9d256e702a02cf95d1c5e02be3ce9",
+    "size": 945602,
     "project": "p19vrgc2"
   },
   {
@@ -82,6 +82,13 @@
     "sha256": "242d496cba0bf334a9f2de7fff47bf30f930da367800cadd44b17a252e6cceeb",
     "size": 270324,
     "project": "IYY9Siz8"
+  },
+  {
+    "path": "mods/papyrus-1.1.0-neoforge-mc26.4.jar",
+    "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/dC9ey5N6/papyrus-1.1.0-neoforge-mc26.4.jar",
+    "sha256": "9fe56dcfb1f168fecf3eecb8d8c88dfc095125ab1b1d4d872f62dff45fc62f8f",
+    "size": 1188607,
+    "project": "LN9BxssP"
   },
   {
     "path": "mods/rechiseled-1.3.0-neoforge-mc26.4.jar",
@@ -98,17 +105,10 @@
     "project": "AANobbMI"
   },
   {
-    "path": "mods/supermartijn642configlib-1.1.8-neoforge-mc26.4.jar",
-    "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/EamsxnUU/supermartijn642configlib-1.1.8-neoforge-mc26.4.jar",
-    "sha256": "05763b2ab74910414382359c397c49b23c58b6917920033cbf55e525715250d5",
-    "size": 206422,
-    "project": "LN9BxssP"
-  },
-  {
-    "path": "mods/supermartijn642corelib-1.1.29.1-neoforge-mc26.4.jar",
-    "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/DjlWsOc2/supermartijn642corelib-1.1.29.1-neoforge-mc26.4.jar",
-    "sha256": "4dffbc0f6d209d88a005f1c58487ee0232b0f6584ab24e5bf7ecfcd864566f98",
-    "size": 632276,
+    "path": "mods/supermartijn642corelib-1.1.30-neoforge-mc26.4.jar",
+    "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/o18hHA2L/supermartijn642corelib-1.1.30-neoforge-mc26.4.jar",
+    "sha256": "d4e544de27d5ea108bb445bc46411de5cf9c032b50d4779c839e6bc248ad995b",
+    "size": 633645,
     "project": "rOUBggPv"
   },
   {
